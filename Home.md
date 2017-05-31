@@ -1,0 +1,71 @@
+# 設計資料
+
+<table>
+  <tr>
+    <td>HTTPリクエスト</td>
+    <td>パラメータ</td>
+    <td>概要</td>
+  </tr>
+</table>
+
+<h3>/api/items</h3>
+<table>
+  <tr>
+    <td>GET</td>
+    <td></td>
+    <td>Itemの一覧取得</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>title</td>
+    <td>タイトルで商品検索（部分一致）</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>note</td>
+    <td>説明文で商品検索（部分一致）</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>price</td>
+    <td>価格で商品検索（部分一致）</td>
+  </tr>
+  <tr>
+    <td>POST</td>
+    <td>title/note/price/image</td>
+    <td>商品を生成</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td></td>
+    <td>商品の一括削除</td>
+  </tr>
+</table>
+
+<h3>/api/items/:id</h3>
+<table>
+  <tr>
+    <td>GET</td>
+    <td></td>
+    <td>商品を取得</td>
+  </tr>
+  <tr>
+    <td>PUT</td>
+    <td>title/note/price/image</td>
+    <td>商品の更新（要素全て入れ替え）</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+    <td></td>
+    <td>商品の削除</td>
+  </tr>
+</table>
+
+<h3>/api/items/:id/:param</h3>
+<table>
+  <tr>
+    <td>GET</td>
+    <td></td>
+    <td>商品の要素を取得</td>
+  </tr>
+</table>
