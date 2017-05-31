@@ -1,5 +1,30 @@
 # 設計資料
 
+<h2>Parameters</h2>
+<table>
+  <tr>
+    <td>text</td>
+    <td>title</td>
+    <td>商品タイトル</td>
+  </tr>
+  <tr>
+    <td>text</td>
+    <td>note</td>
+    <td>説明文</td>
+  </tr>
+  <tr>
+    <td>int</td>
+    <td>price</td>
+    <td>価格</td>
+  </tr>
+  <tr>
+    <td>byte[]</td>
+    <td>image</td>
+    <td>商品画像</td>
+  </tr>
+</table>
+
+<h2>Schema</h2>
 <table>
   <tr>
     <td>HTTPリクエスト</td>
@@ -8,7 +33,7 @@
   </tr>
 </table>
 
-<h3>/api/items</h3>
+<h4>/api/items</h4>
 <table>
   <tr>
     <td>GET</td>
@@ -42,7 +67,7 @@
   </tr>
 </table>
 
-<h3>/api/items/:id</h3>
+<h4>/api/items/:id</h4>
 <table>
   <tr>
     <td>GET</td>
@@ -61,7 +86,7 @@
   </tr>
 </table>
 
-<h3>/api/items/:id/:param</h3>
+<h4>/api/items/:id/:param</h4>
 <table>
   <tr>
     <td>GET</td>
