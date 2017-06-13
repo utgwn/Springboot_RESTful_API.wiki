@@ -98,7 +98,7 @@
   <tr>
     <td>Response header</td>
     <td>
-      Status:200 OK
+      Status: 200 OK
     </td>
   <tr>
     <td>Response</td>
@@ -119,7 +119,7 @@
   <tr>
     <td>Response header</td>
     <td>
-      Status:200 OK
+      Status: 200 OK
     </td>
   <tr>
   <tr>
@@ -151,8 +151,8 @@
   <tr>
     <td>Response header</td>
     <td>
-      Status:201 Created<br>
-      Location:http://localhost:8080/api/items/5
+      Status: 201 Created<br>
+      Location: http://localhost:8080/api/items/5
     </td>
   </tr>
   <tr>
