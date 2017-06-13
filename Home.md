@@ -181,7 +181,7 @@
   <tr>
     <td>Response header</td>
     <td>
-      Status:200 OK
+      Status: 200 OK
     </td>
   </tr>
   <tr>
