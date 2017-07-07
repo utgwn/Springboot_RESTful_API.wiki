@@ -195,7 +195,7 @@
 </table>
 
 
-<h2>Client Error</h2>
+<h2>Error</h2>
 
 <h4>エラー時のレスポンス</h4>
 <table>
